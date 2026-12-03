@@ -12,10 +12,10 @@
         "name": "hype-armor",
         "github": "hype-armor"
     },
-    "version": "1.1.1",
+    "version": "1.1.2",
     "source": {
         "repo": "hype-armor/pi-pocket-resource-queue",
-        "commit": "7f620e77de3a10dea61b35a2fe33d42518b3743b"
+        "commit": "f9345547788c2a79de1e0c44351c9b48cd0e70aa"
     },
     "files": [
         {
@@ -25,8 +25,8 @@
         },
         {
             "name": "resource-queue/index.js",
-            "size": 18029,
-            "sha256": "5e503747255d533a084aab9a6b9a6dcdfcaf211e4058bbee02d19229a6bbae22"
+            "size": 17904,
+            "sha256": "903cb9a5f16fb4ced147503cd29b71e11fc41a16e52b2910a335bc214421d9e0"
         },
         {
             "name": "resource-queue/lib/processes.ts",
