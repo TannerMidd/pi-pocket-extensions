@@ -1,0 +1,73 @@
+{
+    "name": "model-router",
+    "title": "Model router",
+    "description": "Quota-aware multi-model router: tracks live provider quota and recommends models per task for humans and subagents. Reads ~/.pi/agent/{auth,models}.json, ~/.pi-pocket/provider-limits.json, and optional model-router.json; caches Priors benchmarks in ~/.pi-pocket/x.model-router/benchmarks.json (owner page/commands only). Contacts api.anthropic.com, chatgpt.com, localhost /health, and opt-in mypriors.com (MIT, zero auth) on demand or when backgroundPoll is enabled (both off by default). Uses experimental host.on, web.settings/use, and pocket.status/settings/onConversation.",
+    "tags": [
+        "quota",
+        "models",
+        "routing",
+        "benchmarks"
+    ],
+    "author": {
+        "name": "Vishal Raj",
+        "github": "lahsivjar"
+    },
+    "version": "1.0.0",
+    "source": {
+        "repo": "lahsivjar/pi-pocket-model-router",
+        "commit": "7e4a28a9c97079b910048140a8771c4318cd2e7d",
+        "path": ""
+    },
+    "files": [
+        {
+            "name": "model-router.ts",
+            "sha256": "f5d7d397a047b9cb5d9ef7028bb1f07cf4d5f153968ba59776fb10bb0dff82ee",
+            "size": 14616
+        },
+        {
+            "name": "model-router/core.ts",
+            "sha256": "47afa8b805db0d23838948d1cecac96ebef00b83d3226ab6b7e311c9619aa26a",
+            "size": 51228
+        },
+        {
+            "name": "model-router/index.js",
+            "sha256": "ffbf88b75ded0027c238ea0d57c1203627caa487388f1cc95245c87b612d7c40",
+            "size": 17061
+        },
+        {
+            "name": "model-router/styles.css",
+            "sha256": "126a99139cc1544f6d4543e16104ddd9e6877d03b6613c0e3bd6ac53437e89d2",
+            "size": 2231
+        }
+    ],
+    "pocketApi": 2,
+    "minPocket": "0.28.0",
+    "declares": {
+        "extensions": [
+            "model-router"
+        ],
+        "tools": [
+            "router_recommend_model",
+            "router_quota_status"
+        ],
+        "readOnlyTools": [
+            "router_recommend_model",
+            "router_quota_status"
+        ],
+        "hooks": [],
+        "sections": [
+            "model_router"
+        ],
+        "wraps": [],
+        "routes": [
+            "GET overview",
+            "GET session/:id"
+        ],
+        "client": "owner",
+        "access": "owner",
+        "commands": [
+            "global router-quota",
+            "global router-pick"
+        ]
+    }
+}
