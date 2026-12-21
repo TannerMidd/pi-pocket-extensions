@@ -15,7 +15,7 @@
     "version": "1.0.0",
     "source": {
         "repo": "lahsivjar/pi-pocket-model-router",
-        "commit": "7e4a28a9c97079b910048140a8771c4318cd2e7d",
+        "commit": "8ab4381957156f4372ee8979faa89e59d78cbb2e",
         "path": ""
     },
     "files": [
@@ -26,13 +26,13 @@
         },
         {
             "name": "model-router/core.ts",
-            "sha256": "47afa8b805db0d23838948d1cecac96ebef00b83d3226ab6b7e311c9619aa26a",
-            "size": 51228
+            "sha256": "007711f5665b99220868343b14d9110d3fe557373c0b203a263195ecbf6e1793",
+            "size": 51985
         },
         {
             "name": "model-router/index.js",
-            "sha256": "ffbf88b75ded0027c238ea0d57c1203627caa487388f1cc95245c87b612d7c40",
-            "size": 17061
+            "sha256": "5fac65c28570f90629aec65c1bbe45767377762ba61ac8e0b2b9148beb54bec4",
+            "size": 16628
         },
         {
             "name": "model-router/styles.css",
