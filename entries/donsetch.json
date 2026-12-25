@@ -14,17 +14,17 @@
         "name": "Okan Binli",
         "github": "peyloride"
     },
-    "version": "1.3.14",
+    "version": "1.3.15",
     "source": {
         "repo": "peyloride/donsetch-pi-durable",
-        "commit": "5faf9ccffee612799501c399359fcc7a29f91a41",
+        "commit": "4707714984cf1b9534d77d891def618570b73bd0",
         "path": ""
     },
     "files": [
         {
             "name": "donsetch.ts",
-            "sha256": "fda0b77d0820ba271c5fa5b1b5edd3fcd9cfafd16f972f470cc19e7d70f1f57f",
-            "size": 53210
+            "sha256": "de5497d866b72c003c52877cb4800d9a7fbe576b883ebd38b403460c9825c0d2",
+            "size": 53221
         }
     ],
     "pocketApi": 1,
